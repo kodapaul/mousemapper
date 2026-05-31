@@ -30,7 +30,12 @@ It works like a layer: while it's running, your mapped button does the new thing
 
 ## Install
 
-Clone the repo and either run it from Xcode or build a `.dmg`.
+Clone the repo, then either run it from Xcode or build a `.dmg`.
+
+```bash
+git clone https://github.com/kodapaul/mousemapper.git
+cd mousemapper
+```
 
 **Run from Xcode:**
 1. Open `MouseMapper/MouseMapper.xcodeproj`
